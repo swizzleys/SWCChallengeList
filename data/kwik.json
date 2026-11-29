@@ -60,6 +60,18 @@
             "link": "https://youtu.be/cjdZ5sC6DbA?is=FG_rx64x6VKlRxGC",
             "percent": 100,
             "hz": 240
+        },
+        {
+            "user": "Astro",
+            "link": "https://drive.google.com/file/d/10c1sPyPHCaihzozIYH-mucNWPnuxT2wg/view?usp=sharing",
+            "percent": 100,
+            "hz": 120
+        },
+        {
+            "user": "zerofrr",
+            "link": "https://drive.google.com/file/d/14oOBWgCSJSlDOA1h5Y1DyQ4_2raTDFv0/view?usp=sharing",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }
