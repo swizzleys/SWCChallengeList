@@ -7,5 +7,11 @@
     "verification": "https://youtu.be/X3MUnr2zu3U",
     "percentToQualify": "100",
     "records": [
+        {
+            "user": "MIXZED",
+            "link": "https://youtu.be/QiW8O10FzIo",
+            "percent": 100,
+            "hz": 240
+        }
     ]
 }
